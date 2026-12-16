@@ -19,3 +19,6 @@ I found that my Neural Network performed slightly better than Logistic Regressio
 <img width="612" height="212" alt="image" src="https://github.com/user-attachments/assets/da012bc4-b11b-4e24-8ca4-7704064ee5a9" />
 
 
+FYI: 
+
+# Couldn't Upload Full Dataset cause it was too large 
