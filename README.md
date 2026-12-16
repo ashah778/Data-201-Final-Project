@@ -9,7 +9,7 @@ https://archive.ics.uci.edu/dataset/296/diabetes+130-us-hospitals-for-years-1999
 
 # Project Description:
 
-For this project, I used hospital data to predict whether patients with diabetes would be readmitted to the hospital. I focused on predicting whether patients would be readmitted after 30 days or not readmitted. I used four predictors: time in hospital, number of lab procedures, number of medications, and previous inpatient visits. I compared Logistic Regression and a Neural Network. The Neural Network performed slightly better, with higher accuracy and recall. However, both models had similar overall performance.
+For this project, I used hospital data to predict whether patients with diabetes would be readmitted to the hospital. I focused on predicting whether patients would be readmitted after 30 days or not readmitted. I used four predictors: time in hospital, number of lab procedures, number of medications, and previous inpatient visits and had one target which was readmitted. I compared Logistic Regression and a Neural Network. The Neural Network performed slightly better, with higher accuracy and recall. However, both models had similar overall performance.
 
 # Main Finding
 
